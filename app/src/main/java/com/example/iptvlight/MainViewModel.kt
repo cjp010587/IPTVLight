@@ -34,6 +34,7 @@ class MainViewModel(private val app: Application) : AndroidViewModel(app) {
         }
     }
 
+    @JvmName("applySource")
     fun setSource(value: String) {
         source = value.trim()
         prefs.edit().putString("source", source).apply()
